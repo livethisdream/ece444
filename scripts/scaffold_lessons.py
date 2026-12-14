@@ -258,6 +258,9 @@ def toc_yaml():
         "      - file: syllabus",
         "      - file: materials",
         "      - file: interactives",
+        # The end-of-semester workload survey (Neil, 2026-12-14). Remove the
+        # line once the survey closes.
+        "      - file: survey",
     ]
     for mnum, m in MODULES.items():
         lines.append("")
