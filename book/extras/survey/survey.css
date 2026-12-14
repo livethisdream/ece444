@@ -1,0 +1,101 @@
+/* The course workload survey (book/survey.md). Palette from shell.css. */
+.survey { margin: 1.5rem 0 3rem; }
+.survey-part {
+  border: 0;
+  border-top: 2px solid var(--blue, #0067b9);
+  margin: 2rem 0 0;
+  padding: 0.5rem 0 0;
+  min-width: 0;
+}
+.survey-part legend {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--blue, #0067b9);
+  padding: 0 0.5rem 0 0;
+}
+.survey-q { margin: 1.25rem 0 1.75rem; }
+.survey-stem { display: block; font-weight: 600; margin: 0 0 0.6rem; }
+.survey-n { color: var(--blue, #0067b9); margin-right: 0.25rem; }
+.survey-key { color: var(--muted, #5a5a5a); font-size: 0.9rem; }
+
+.survey-row {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--rule, rgba(0, 74, 133, 0.16));
+}
+.survey-item { display: block; margin-bottom: 0.35rem; }
+.survey-opts, .survey-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.survey-list { flex-direction: column; align-items: flex-start; }
+
+.survey-opts label, .survey-list label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--rule-strong, rgba(0, 74, 133, 0.42));
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.92rem;
+  line-height: 1.3;
+}
+.survey-list label { border-radius: 6px; }
+.survey-opts label:has(input:checked), .survey-list label:has(input:checked) {
+  background: var(--soft, rgba(0, 103, 185, 0.07));
+  border-color: var(--blue, #0067b9);
+  color: var(--blue, #0067b9);
+  font-weight: 600;
+}
+.survey input[type="radio"] { accent-color: var(--blue, #0067b9); margin: 0; }
+.survey input:focus-visible, .survey select:focus-visible,
+.survey textarea:focus-visible, .survey button:focus-visible {
+  outline: 2px solid var(--blue, #0067b9);
+  outline-offset: 2px;
+}
+
+.survey select, .survey textarea {
+  font: inherit;
+  color: var(--ink, #1a1a1a);
+  background: var(--panel, #fff);
+  border: 1px solid var(--rule-strong, rgba(0, 74, 133, 0.42));
+  border-radius: 6px;
+  padding: 0.45rem 0.6rem;
+  max-width: 100%;
+}
+.survey textarea { width: 100%; box-sizing: border-box; resize: vertical; }
+
+.survey-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.survey button {
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: var(--blue, #0067b9);
+  border: 0;
+  border-radius: 6px;
+  padding: 0.65rem 1.4rem;
+  cursor: pointer;
+}
+.survey button:disabled { opacity: 0.5; cursor: default; }
+.survey-note { color: var(--muted, #5a5a5a); font-size: 0.9rem; }
+
+.survey-state:empty { display: none; }
+.survey-state {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border-left: 4px solid var(--blue, #0067b9);
+  background: var(--soft, rgba(0, 103, 185, 0.07));
+  font-weight: 600;
+}
+.survey-state[data-kind="error"] {
+  border-left-color: var(--red, #b01e24);
+  background: var(--soft-red, rgba(176, 30, 36, 0.07));
+}
+/* A survey that is closed or done shows its message, not its questions. */
+.survey-closed .survey-part, .survey-closed .survey-actions { display: none; }
+
+/* The honeypot: hidden from people, filled in only by bots. */
+.survey-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }

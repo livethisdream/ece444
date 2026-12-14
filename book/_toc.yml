@@ -11,6 +11,7 @@ parts:
       - file: syllabus
       - file: materials
       - file: interactives
+      - file: survey
 
   - caption: Module 1 — Foundations of Electromagnetics and Antennas
     chapters:
