@@ -11,7 +11,7 @@ not tie your answers to your account. I receive each submission as a
 separate file that carries only its date. You can submit once per browser.
 
 <link rel="stylesheet" href="survey/survey.css">
-<form class="survey" id="workload-survey" data-survey="fall2026-workload" data-endpoint="" novalidate>
+<form class="survey" id="workload-survey" data-survey="fall2026-workload" data-endpoint="https://script.google.com/macros/s/AKfycbyJj_XVjovcsslOWJRKFhIxNntlXpKJcC56zTrMHsyNk7Pn9OV-KnS1-xeYsz3rFYOl/exec" novalidate>
 <p class="survey-state" role="status" aria-live="polite"></p>
 <fieldset class="survey-part">
 <legend>Part 1: Time</legend>
