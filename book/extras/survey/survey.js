@@ -23,7 +23,7 @@
     var HOURS = [['under3', 'Under 3'], ['3-5', '3–5'], ['5-8', '5–8'],
                  ['8-12', '8–12'], ['over12', 'Over 12']];
     var LEARN = [['lot', 'Learned a lot'], ['some', 'Learned some'],
-                 ['busywork', 'Mostly busywork'], ['skipped', "Skipped or don't remember"]];
+                 ['busywork', 'Mostly busywork'], ['skipped', 'Skipped']];
     var AGREE = [['sd', 'Strongly disagree'], ['d', 'Disagree'], ['n', 'Neutral'],
                  ['a', 'Agree'], ['sa', 'Strongly agree']];
 
@@ -82,6 +82,7 @@
             r.setAttribute('aria-label', row[1]);
             r.appendChild(el('span', 'survey-item', row[1]));
             var opts = el('span', 'survey-opts');
+            opts.style.setProperty('--n', m.options.length);
             m.options.forEach(function (o) {
                 var lab = el('label');
                 var inp = document.createElement('input');

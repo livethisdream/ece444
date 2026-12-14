@@ -32,7 +32,7 @@ separate file that carries only its date. You can submit once per browser.
 <legend>Part 2: Each lab and practice set</legend>
 <div class="survey-q" data-q="q4">
 <p class="survey-stem"><span class="survey-n">4.</span> For each item, how much did you learn for the time it took?</p>
-<div class="survey-key">Learned a lot · Learned some · Mostly busywork · Skipped or don't remember</div>
+<div class="survey-key">Learned a lot · Learned some · Mostly busywork · Skipped</div>
 </div>
 <div class="survey-q" data-q="q5">
 <p class="survey-stem"><span class="survey-n">5.</span> Which single item taught you the most?</p>
